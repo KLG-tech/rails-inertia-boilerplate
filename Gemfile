@@ -22,7 +22,7 @@ gem "jbuilder"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 # Use good_job for background job processing [https://github.com/bensheldon/good_job]
-gem "good_job", "~> 4.0"
+gem "good_job", "~> 4.13"
 
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
