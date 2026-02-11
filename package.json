@@ -13,7 +13,7 @@
     "@headlessui/vue": "^1.7.23",
     "@heroicons/vue": "^2.1.5",
     "@inertiajs/vue3": "^1.0.16",
-    "axios": "^1.6.8",
+    "axios": "^1.13.5",
     "vue": "^3.4.38"
   },
   "devDependencies": {
